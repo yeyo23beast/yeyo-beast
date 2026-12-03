@@ -1,0 +1,5 @@
+# Full-size originals (large, and some contain GPS location data).
+# Only the resized, metadata-free copies in assets/img/ are published.
+Photos/
+
+.DS_Store
