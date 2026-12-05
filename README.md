@@ -14,17 +14,25 @@ disclosure.html                Required FTC affiliate disclosure
 plans/stairs.html              2-step wraparound box stairs plan (complete)
 plans/patio-cover.html         16'x24' patio cover / pergola plan (complete)
 plans/paver-patio.html         16'x24' paver patio plan (complete)
-css/style.css                  Shared styling (indigo/gold palette)
-js/main.js                     Tiny helper (sets the footer year)
+css/main.css                   Shared styling (cobalt / navy / amber palette, Inter font)
+js/main.js                     Footer year, mobile menu, current-page highlight
 js/design-request-form.js      Builds a mailto: link from the CAD request form
 ```
 
 ## Adding photos and videos
 
 **Photos.** Keep your full-size originals in `Photos/` (this folder is git-ignored,
-so it is never published — some originals contain GPS location data). The site
-uses resized, metadata-free copies in `assets/img/`. Always use those copies on
-the site and in the Google Docs. To add a photo, copy this block into a plan page:
+so it is never published — some originals contain GPS location data). Web-ready
+copies (resized, metadata stripped) are made from them:
+
+- `Photos/_web-ready/` holds a private web-ready copy of every photo, including the
+  ones reserved for the paid PDFs. Nothing in this folder is published.
+- `assets/img/` holds only the photos that appear on the public pages. Anything in
+  this folder is public, so never put paid-pack photos here.
+- `Photos/_photo-guide.html` (open it in your browser) lists every photo with its ID,
+  where it is used, and notes. Use the IDs (like `pc-26`) when asking for changes.
+
+To add a photo to a plan page, copy this block:
 
 ```html
 <figure class="photo">
