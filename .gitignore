@@ -3,3 +3,6 @@
 Photos/
 
 .DS_Store
+
+# Permit submission (contains personal/address info)
+*.pdf
