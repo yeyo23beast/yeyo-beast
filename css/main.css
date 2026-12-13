@@ -567,3 +567,12 @@ footer.site-footer .wrap {
 
 footer.site-footer a { color: #fff; text-decoration: none; }
 footer.site-footer a:hover { color: var(--amber); }
+
+/* ---------- Videos page ---------- */
+
+.video-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; margin: 1rem 0 1.5rem; }
+.video-grid.featured { grid-template-columns: minmax(260px, 24rem); justify-content: center; }
+.video-card { background: #fff; border: 1px solid var(--sky-200); border-radius: 12px; padding: .75rem; }
+.video-card iframe { display: block; width: 100%; height: 620px; border: 0; border-radius: 8px; background: var(--sky-100, #eef4ff); }
+.video-card p { font-size: .88rem; color: var(--slate); margin: .6rem .25rem .1rem; }
+.small-note { font-size: .82rem; color: var(--slate); }
