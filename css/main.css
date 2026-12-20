@@ -601,3 +601,7 @@ footer.site-footer a:hover { color: var(--amber); }
 .bundle-banner p { color: var(--sky-300); margin: 0; }
 .link-item.etsy-link { background: var(--amber); color: var(--ink); }
 .link-item.etsy-link:hover { background: var(--amber-dark); color: var(--ink); }
+
+.photo-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin: 1.5rem 0; align-items: start; }
+.photo-row figure.photo { margin: 0; max-width: none; }
+.photo-row figure.photo img { aspect-ratio: 3 / 4; width: 100%; height: auto; object-fit: cover; }
