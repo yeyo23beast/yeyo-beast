@@ -576,3 +576,28 @@ footer.site-footer a:hover { color: var(--amber); }
 .video-card iframe { display: block; width: 100%; height: 620px; border: 0; border-radius: 8px; background: var(--sky-100, #eef4ff); }
 .video-card p { font-size: .88rem; color: var(--slate); margin: .6rem .25rem .1rem; }
 .small-note { font-size: .82rem; color: var(--slate); }
+
+/* ---------- Etsy calls to action ---------- */
+
+.card-actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: auto; }
+.plan-card .card-actions .btn { margin-top: 0; }
+.plan-card .btn.etsy { background: var(--amber); color: var(--ink); }
+.plan-card .btn.etsy:hover { background: var(--amber-dark); color: var(--ink); }
+
+.bundle-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  background: var(--navy);
+  color: #fff;
+  border-radius: 14px;
+  padding: 1.25rem 1.5rem;
+  margin: 1.25rem 0;
+}
+
+.bundle-banner h3 { color: #fff; margin: 0 0 .25rem; }
+.bundle-banner p { color: var(--sky-300); margin: 0; }
+.link-item.etsy-link { background: var(--amber); color: var(--ink); }
+.link-item.etsy-link:hover { background: var(--amber-dark); color: var(--ink); }
