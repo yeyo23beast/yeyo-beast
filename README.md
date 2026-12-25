@@ -53,6 +53,17 @@ Use `<div class="photo-grid">` around several `<figure>` blocks for a side-by-si
 
 `VIDEO_ID` is the part after `v=` in the video's URL.
 
+## Visitor stats
+
+Stats are at https://yeyo23beast.goatcounter.com. The tracking code is in
+`js/main.js`, which every page loads. Etsy button clicks show up as `etsy-...`
+events, and local previews are not counted.
+
+- To stop counting your own visits, open the live site once in each browser with
+  `#toggle-goatcounter` on the end of the address.
+- To see which app sent people, use `links.html?campaign=instagram` (or
+  `tiktok`, `youtube`) as that app's bio link.
+
 ## Preview locally (free, no account needed)
 
 From this folder, run:
